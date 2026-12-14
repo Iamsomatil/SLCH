@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const HeroSection: React.FC = () => {
@@ -16,7 +16,7 @@ const HeroSection: React.FC = () => {
             remediation, pavement, elevator, roofing, protective, and specialty
             services for government and enterprise clients.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link to="/services" className="btn-primary">
               Explore capabilities
               <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -24,6 +24,16 @@ const HeroSection: React.FC = () => {
             <Link to="/past-performance" className="btn-secondary">
               View past performance
             </Link>
+            <a
+              href="/documents/sunlife-capability-statement.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+            >
+              <FileText className="mr-2 h-4 w-4" aria-hidden="true" />
+              Capability Statement
+              <span className="sr-only"> (PDF, opens in a new tab)</span>
+            </a>
           </div>
         </div>
 
